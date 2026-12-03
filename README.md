@@ -1,12 +1,15 @@
-# Celia · Fonética
-Práctica A: CAT /æ/, CAR /ɑː/ y CUP /ʌ/. Ejercicios de la ficha, audios, palabras y frases sincronizadas, corrección y repaso.
+# Celia English Studio · Pronunciación A1
 
-Este repositorio contiene únicamente la práctica de pronunciación. No contiene exámenes, resultados, datos de alumnado ni credenciales. El proyecto general se mantiene privado.
+[Abre Pronunciación A1](https://missceteach-gif.github.io/celia-phonetics/).
+Las fichas por sonido comparten el diseño y los ejercicios de la vocal A. Incluyen clips independientes, frases, QR y progreso local. El repositorio también publica los ejercicios NEF de las unidades 1–3 y otras actividades A1.
 
 ## Desarrollo
-Node 22 o superior. `npm install` y `npm run build`. Los audios se restauran desde audio-a.tar.gz. El directorio dist se publica en GitHub Pages con la ruta base /celia-phonetics/.
 
-## Estado
-A es el primer bloque. Los demás sonidos están pendientes de incorporación y revisión. No se declara completada la colección.
+Con Node 22 o superior, ejecuta `npm install --ignore-scripts` y `npm run build`. GitHub Pages publica `dist` con el flujo existente.
 
-Materiales educativos aportados por la docente; no se concede una licencia de redistribución de los materiales originales.
+- `src/portable` contiene la versión actual de pronunciación.
+- `src/portable/media/manifest.json` verifica el paquete que contiene los archivos de audio y los QR.
+- `a1/pronunciation/worksheet-a` es la ficha original adicional de la A. Otros ejercicios adicionales siguen enlazados en Celia English Studio.
+- Las páginas practican y corrigen en el navegador. Los resultados docentes y las credenciales se gestionan fuera de este repositorio.
+
+Materiales educativos aportados por la docente. Los ejemplos sin grabación original están identificados como voz de práctica.

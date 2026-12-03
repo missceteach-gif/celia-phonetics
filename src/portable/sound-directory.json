@@ -1,0 +1,455 @@
+[
+  {
+    "id": "vowels",
+    "es": "Vocales",
+    "en": "Vowels",
+    "groups": [
+      {
+        "id": "a",
+        "name": "A",
+        "sounds": [
+          {
+            "id": "cat",
+            "word": "CAT",
+            "ipa": "æ",
+            "label": "A corta"
+          },
+          {
+            "id": "car",
+            "word": "CAR",
+            "ipa": "ɑː",
+            "label": "A larga"
+          },
+          {
+            "id": "cup",
+            "word": "CUP",
+            "ipa": "ʌ",
+            "label": "A central corta"
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "name": "E y schwa",
+        "sounds": [
+          {
+            "id": "pen",
+            "word": "PEN",
+            "ipa": "e",
+            "label": "E corta"
+          },
+          {
+            "id": "girl",
+            "word": "GIRL",
+            "ipa": "ɜː",
+            "label": "Vocal central larga"
+          },
+          {
+            "id": "about",
+            "word": "ABOUT",
+            "ipa": "ə",
+            "label": "Schwa · vocal átona"
+          }
+        ]
+      },
+      {
+        "id": "i",
+        "name": "I",
+        "sounds": [
+          {
+            "id": "happy",
+            "word": "HAPPY",
+            "ipa": "i",
+            "label": "I final sin acento"
+          },
+          {
+            "id": "see",
+            "word": "TREE",
+            "ipa": "iː",
+            "label": "I larga"
+          },
+          {
+            "id": "sit",
+            "word": "SIT",
+            "ipa": "ɪ",
+            "label": "I corta"
+          }
+        ]
+      },
+      {
+        "id": "o",
+        "name": "O",
+        "sounds": [
+          {
+            "id": "hot",
+            "word": "HOT",
+            "ipa": "ɒ",
+            "label": "O corta"
+          },
+          {
+            "id": "more",
+            "word": "MORE",
+            "ipa": "ɔː",
+            "label": "O larga"
+          }
+        ]
+      },
+      {
+        "id": "u",
+        "name": "U",
+        "sounds": [
+          {
+            "id": "book",
+            "word": "BOOK",
+            "ipa": "ʊ",
+            "label": "U corta"
+          },
+          {
+            "id": "zoo",
+            "word": "ZOO",
+            "ipa": "uː",
+            "label": "U larga"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "diphthongs",
+    "es": "Diptongos",
+    "en": "Diphthongs",
+    "groups": [
+      {
+        "id": "all-diphthongs",
+        "name": "",
+        "sounds": [
+          {
+            "id": "my",
+            "word": "MY",
+            "ipa": "aɪ",
+            "label": "Diptongo de MY"
+          },
+          {
+            "id": "day",
+            "word": "DAY",
+            "ipa": "eɪ",
+            "label": "Diptongo de DAY"
+          },
+          {
+            "id": "boy",
+            "word": "BOY",
+            "ipa": "ɔɪ",
+            "label": "Diptongo de BOY"
+          },
+          {
+            "id": "cow",
+            "word": "COW",
+            "ipa": "aʊ",
+            "label": "Diptongo de COW"
+          },
+          {
+            "id": "boat",
+            "word": "BOAT",
+            "ipa": "əʊ",
+            "label": "Diptongo de BOAT"
+          },
+          {
+            "id": "hear",
+            "word": "HEAR",
+            "ipa": "ɪə",
+            "label": "Diptongo de HEAR"
+          },
+          {
+            "id": "music",
+            "word": "MUSIC",
+            "ipa": "juː",
+            "label": "Combinación de MUSIC"
+          },
+          {
+            "id": "hair",
+            "word": "HAIR",
+            "ipa": "eə",
+            "label": "Diptongo de HAIR"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "consonants",
+    "es": "Consonantes",
+    "en": "Consonants",
+    "groups": [
+      {
+        "id": "glides",
+        "name": "Y y W iniciales",
+        "sounds": [
+          {
+            "id": "yes",
+            "word": "YES",
+            "ipa": "j",
+            "label": "Y inicial · semiconsonante"
+          },
+          {
+            "id": "way",
+            "word": "WAY",
+            "ipa": "w",
+            "label": "W inicial · semiconsonante"
+          }
+        ]
+      },
+      {
+        "id": "b-v",
+        "name": "B y V",
+        "sounds": [
+          {
+            "id": "boy-b",
+            "word": "BOY",
+            "ipa": "b",
+            "label": "B al inicio"
+          },
+          {
+            "id": "club",
+            "word": "CLUB",
+            "ipa": "b",
+            "label": "B al final"
+          },
+          {
+            "id": "very",
+            "word": "VERY",
+            "ipa": "v",
+            "label": "V con voz"
+          }
+        ]
+      },
+      {
+        "id": "d-th",
+        "name": "D y TH",
+        "sounds": [
+          {
+            "id": "dog",
+            "word": "DOG",
+            "ipa": "d",
+            "label": "D al inicio"
+          },
+          {
+            "id": "send",
+            "word": "SEND",
+            "ipa": "d",
+            "label": "D al final"
+          },
+          {
+            "id": "this",
+            "word": "THIS",
+            "ipa": "ð",
+            "label": "TH con voz"
+          },
+          {
+            "id": "think",
+            "word": "THINK",
+            "ipa": "θ",
+            "label": "TH sin voz"
+          }
+        ]
+      },
+      {
+        "id": "g-k",
+        "name": "G, K y KS",
+        "sounds": [
+          {
+            "id": "go",
+            "word": "GO",
+            "ipa": "ɡ",
+            "label": "G al inicio"
+          },
+          {
+            "id": "cat-k",
+            "word": "CAT",
+            "ipa": "k",
+            "label": "K al inicio"
+          },
+          {
+            "id": "bag",
+            "word": "BAG",
+            "ipa": "ɡ",
+            "label": "G al final"
+          },
+          {
+            "id": "take",
+            "word": "TAKE",
+            "ipa": "k",
+            "label": "K al final"
+          },
+          {
+            "id": "box",
+            "word": "BOX",
+            "ipa": "ks",
+            "label": "Grupo KS"
+          }
+        ]
+      },
+      {
+        "id": "p-t",
+        "name": "P y T",
+        "sounds": [
+          {
+            "id": "please",
+            "word": "PLEASE",
+            "ipa": "p",
+            "label": "P al inicio"
+          },
+          {
+            "id": "cup-p",
+            "word": "CUP",
+            "ipa": "p",
+            "label": "P al final"
+          },
+          {
+            "id": "tea",
+            "word": "TEA",
+            "ipa": "t",
+            "label": "T al inicio y al final"
+          }
+        ]
+      },
+      {
+        "id": "f-l-m-n",
+        "name": "F, L, M y N",
+        "sounds": [
+          {
+            "id": "five",
+            "word": "FIVE",
+            "ipa": "f",
+            "label": "F al inicio"
+          },
+          {
+            "id": "like-l",
+            "word": "LIKE",
+            "ipa": "l",
+            "label": "L al inicio"
+          },
+          {
+            "id": "me",
+            "word": "ME",
+            "ipa": "m",
+            "label": "M al inicio"
+          },
+          {
+            "id": "nice",
+            "word": "NICE",
+            "ipa": "n",
+            "label": "N al inicio"
+          }
+        ]
+      },
+      {
+        "id": "final",
+        "name": "F, M, N y NG finales",
+        "sounds": [
+          {
+            "id": "off",
+            "word": "OFF",
+            "ipa": "f",
+            "label": "F al final"
+          },
+          {
+            "id": "name-m",
+            "word": "NAME",
+            "ipa": "m",
+            "label": "M al final"
+          },
+          {
+            "id": "plane",
+            "word": "PLANE",
+            "ipa": "n",
+            "label": "N al final"
+          },
+          {
+            "id": "sing",
+            "word": "SING",
+            "ipa": "ŋ",
+            "label": "NG sin G separada"
+          },
+          {
+            "id": "angry",
+            "word": "ANGRY",
+            "ipa": "ŋɡ",
+            "label": "NG con G"
+          }
+        ]
+      },
+      {
+        "id": "s-z",
+        "name": "S y Z",
+        "sounds": [
+          {
+            "id": "stop",
+            "word": "STOP",
+            "ipa": "s",
+            "label": "S al principio de un grupo"
+          },
+          {
+            "id": "rose",
+            "word": "ROSE",
+            "ipa": "z",
+            "label": "S con voz"
+          },
+          {
+            "id": "same",
+            "word": "SAME",
+            "ipa": "s",
+            "label": "S sin voz"
+          }
+        ]
+      },
+      {
+        "id": "sh-ch",
+        "name": "SH y CH",
+        "sounds": [
+          {
+            "id": "shop",
+            "word": "SHOP",
+            "ipa": "ʃ",
+            "label": "SH sin voz"
+          },
+          {
+            "id": "vision",
+            "word": "VISION",
+            "ipa": "ʒ",
+            "label": "Sonido de VISION con voz"
+          },
+          {
+            "id": "chair",
+            "word": "CHAIR",
+            "ipa": "tʃ",
+            "label": "CH sin voz"
+          },
+          {
+            "id": "job",
+            "word": "JOB",
+            "ipa": "dʒ",
+            "label": "J inglesa con voz"
+          }
+        ]
+      },
+      {
+        "id": "r-h",
+        "name": "R y H",
+        "sounds": [
+          {
+            "id": "red",
+            "word": "RED",
+            "ipa": "r",
+            "label": "R inglesa"
+          },
+          {
+            "id": "happy-h",
+            "word": "HAPPY",
+            "ipa": "h",
+            "label": "H aspirada"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -16,3 +16,6 @@ for (const lesson of ['3a-verb-phrases','3b-jobs','3c-question-words']) {
   await cp(dir + '/index.html', 'dist/' + dir + '/index.html');
 }
 await writeFile('dist/.nojekyll','');
+
+// Replace the old pronunciation entry points with the version used on Celia English Studio.
+await import('./src/portable/build.mjs');
