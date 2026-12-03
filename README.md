@@ -13,3 +13,5 @@ Con Node 22 o superior, ejecuta `npm install --ignore-scripts` y `npm run build`
 - Las páginas practican y corrigen en el navegador. Los resultados docentes y las credenciales se gestionan fuera de este repositorio.
 
 Materiales educativos aportados por la docente. Los ejemplos sin grabación original están identificados como voz de práctica.
+
+Los recortes de MORE /ɔː/ en `src/portable/media/recuts` proceden de la pista 44. Las voces de práctica de *full*, *fool*, *got* y *duck* se generaron con el modelo Piper `en_GB-cori-medium`, entrenado con la voz de Cori Samuel para [Hi-Fi TTS](https://www.openslr.org/109/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

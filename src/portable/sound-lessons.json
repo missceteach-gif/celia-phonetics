@@ -4225,7 +4225,7 @@
           "mark": "sh[or]t",
           "ipa": "ʃɔːt",
           "es": "corto",
-          "src": "/celia-phonetics/audio/pronunciation/sound-clips/ou-original-short.mp3",
+          "src": "/celia-phonetics/audio/pronunciation/sound-clips/ou-original-short-v2.mp3",
           "recorded": true
         }
       ],
@@ -4279,7 +4279,7 @@
         "mark": "m[ore]",
         "ipa": "mɔː",
         "es": "más",
-        "src": "/celia-phonetics/audio/pronunciation/sound-clips/ou-original-more.mp3",
+        "src": "/celia-phonetics/audio/pronunciation/sound-clips/ou-original-more-v2.mp3",
         "recorded": true
       },
       {
@@ -4287,7 +4287,7 @@
         "mark": "bef[ore]",
         "ipa": "bɪˈfɔː",
         "es": "antes",
-        "src": "/celia-phonetics/audio/pronunciation/sound-clips/ou-original-before.mp3",
+        "src": "/celia-phonetics/audio/pronunciation/sound-clips/ou-original-before-v2.mp3",
         "recorded": true
       },
       {
@@ -4295,7 +4295,7 @@
         "mark": "fl[oor]",
         "ipa": "flɔː",
         "es": "suelo",
-        "src": "/celia-phonetics/audio/pronunciation/sound-clips/ou-original-floor.mp3",
+        "src": "/celia-phonetics/audio/pronunciation/sound-clips/ou-original-floor-v2.mp3",
         "recorded": true
       },
       {
@@ -4303,7 +4303,7 @@
         "mark": "d[oor]",
         "ipa": "dɔː",
         "es": "puerta",
-        "src": "/celia-phonetics/audio/pronunciation/sound-clips/ou-original-door.mp3",
+        "src": "/celia-phonetics/audio/pronunciation/sound-clips/ou-original-door-v2.mp3",
         "recorded": true
       },
       {
@@ -4311,7 +4311,7 @@
         "mark": "sh[or]t",
         "ipa": "ʃɔːt",
         "es": "corto",
-        "src": "/celia-phonetics/audio/pronunciation/sound-clips/ou-original-short.mp3",
+        "src": "/celia-phonetics/audio/pronunciation/sound-clips/ou-original-short-v2.mp3",
         "recorded": true
       },
       {
@@ -4319,7 +4319,7 @@
         "mark": "t[al]l",
         "ipa": "tɔːl",
         "es": "alto",
-        "src": "/celia-phonetics/audio/pronunciation/sound-clips/ou-original-tall.mp3",
+        "src": "/celia-phonetics/audio/pronunciation/sound-clips/ou-original-tall-v2.mp3",
         "recorded": true
       },
       {
@@ -4327,7 +4327,7 @@
         "mark": "c[al]l",
         "ipa": "kɔːl",
         "es": "llamar",
-        "src": "/celia-phonetics/audio/pronunciation/sound-clips/ou-original-call.mp3",
+        "src": "/celia-phonetics/audio/pronunciation/sound-clips/ou-original-call-v2.mp3",
         "recorded": true
       },
       {
@@ -4335,7 +4335,7 @@
         "mark": "b[al]l",
         "ipa": "bɔːl",
         "es": "pelota",
-        "src": "/celia-phonetics/audio/pronunciation/sound-clips/ou-original-ball.mp3",
+        "src": "/celia-phonetics/audio/pronunciation/sound-clips/ou-original-ball-v2.mp3",
         "recorded": true
       }
     ],
@@ -4463,7 +4463,7 @@
           "mark": "sh[or]t",
           "ipa": "ʃɔːt",
           "es": "corto",
-          "src": "/celia-phonetics/audio/pronunciation/sound-clips/ou-original-short.mp3",
+          "src": "/celia-phonetics/audio/pronunciation/sound-clips/ou-original-short-v2.mp3",
           "recorded": true
         },
         {
@@ -4934,8 +4934,8 @@
         "mark": "f[u]ll",
         "ipa": "fʊl",
         "es": "lleno",
-        "src": "/celia-phonetics/audio/pronunciation/sound-clips/ou-original-full.mp3",
-        "recorded": true
+        "src": "/celia-phonetics/audio/pronunciation/sound-clips/guide-full-v2.mp3",
+        "recorded": false
       }
     ],
     "phrases": [
@@ -5747,16 +5747,16 @@
           "mark": "f[u]ll",
           "ipa": "fʊl",
           "es": "lleno",
-          "src": "/celia-phonetics/audio/pronunciation/sound-clips/ou-original-full.mp3",
-          "recorded": true
+          "src": "/celia-phonetics/audio/pronunciation/sound-clips/guide-full-v2.mp3",
+          "recorded": false
         },
         {
           "word": "fool",
           "mark": "f[oo]l",
           "ipa": "fuːl",
           "es": "tonto",
-          "src": "/celia-phonetics/audio/pronunciation/sound-clips/ou-original-fool.mp3",
-          "recorded": true
+          "src": "/celia-phonetics/audio/pronunciation/sound-clips/guide-fool-v2.mp3",
+          "recorded": false
         }
       ],
       [
@@ -5873,8 +5873,8 @@
         "mark": "f[oo]l",
         "ipa": "fuːl",
         "es": "tonto",
-        "src": "/celia-phonetics/audio/pronunciation/sound-clips/ou-original-fool.mp3",
-        "recorded": true
+        "src": "/celia-phonetics/audio/pronunciation/sound-clips/guide-fool-v2.mp3",
+        "recorded": false
       }
     ],
     "phrases": [
@@ -5956,16 +5956,16 @@
           "mark": "f[oo]l",
           "ipa": "fuːl",
           "es": "tonto",
-          "src": "/celia-phonetics/audio/pronunciation/sound-clips/ou-original-fool.mp3",
-          "recorded": true
+          "src": "/celia-phonetics/audio/pronunciation/sound-clips/guide-fool-v2.mp3",
+          "recorded": false
         },
         {
           "word": "full",
           "mark": "f[u]ll",
           "ipa": "fʊl",
           "es": "lleno",
-          "src": "/celia-phonetics/audio/pronunciation/sound-clips/ou-original-full.mp3",
-          "recorded": true
+          "src": "/celia-phonetics/audio/pronunciation/sound-clips/guide-full-v2.mp3",
+          "recorded": false
         }
       ],
       [
@@ -7807,7 +7807,7 @@
         "mark": "[g]ot",
         "ipa": "ɡɒt",
         "es": "conseguí",
-        "src": "/celia-phonetics/audio/pronunciation/sound-clips/word-got.mp3",
+        "src": "/celia-phonetics/audio/pronunciation/sound-clips/guide-got-v2.mp3",
         "recorded": false
       }
     ],
@@ -8984,7 +8984,7 @@
         "mark": "[m]ore",
         "ipa": "mɔː",
         "es": "más",
-        "src": "/celia-phonetics/audio/pronunciation/sound-clips/ou-original-more.mp3",
+        "src": "/celia-phonetics/audio/pronunciation/sound-clips/ou-original-more-v2.mp3",
         "recorded": true
       },
       {
@@ -11727,7 +11727,7 @@
           "mark": "d[u]ck",
           "ipa": "dʌk",
           "es": "pato",
-          "src": "/celia-phonetics/audio/pronunciation/sound-clips/word-duck.mp3",
+          "src": "/celia-phonetics/audio/pronunciation/sound-clips/guide-duck-v2.mp3",
           "recorded": false
         }
       ]
@@ -11928,7 +11928,7 @@
         "mark": "sh[or]t",
         "ipa": "ʃɔːt",
         "es": "corto",
-        "src": "/celia-phonetics/audio/pronunciation/sound-clips/ou-original-short.mp3",
+        "src": "/celia-phonetics/audio/pronunciation/sound-clips/ou-original-short-v2.mp3",
         "recorded": true
       },
       {
@@ -11982,7 +11982,7 @@
           "mark": "sh[or]t",
           "ipa": "ʃɔːt",
           "es": "corto",
-          "src": "/celia-phonetics/audio/pronunciation/sound-clips/ou-original-short.mp3",
+          "src": "/celia-phonetics/audio/pronunciation/sound-clips/ou-original-short-v2.mp3",
           "recorded": true
         },
         {
@@ -12078,8 +12078,8 @@
         "mark": "f[u]ll",
         "ipa": "fʊl",
         "es": "lleno",
-        "src": "/celia-phonetics/audio/pronunciation/sound-clips/ou-original-full.mp3",
-        "recorded": true
+        "src": "/celia-phonetics/audio/pronunciation/sound-clips/guide-full-v2.mp3",
+        "recorded": false
       }
     ],
     "phrases": [
@@ -12116,16 +12116,16 @@
           "mark": "f[u]ll",
           "ipa": "fʊl",
           "es": "lleno",
-          "src": "/celia-phonetics/audio/pronunciation/sound-clips/ou-original-full.mp3",
-          "recorded": true
+          "src": "/celia-phonetics/audio/pronunciation/sound-clips/guide-full-v2.mp3",
+          "recorded": false
         },
         {
           "word": "fool",
           "mark": "f[oo]l",
           "ipa": "fuːl",
           "es": "tonto",
-          "src": "/celia-phonetics/audio/pronunciation/sound-clips/ou-original-fool.mp3",
-          "recorded": true
+          "src": "/celia-phonetics/audio/pronunciation/sound-clips/guide-fool-v2.mp3",
+          "recorded": false
         }
       ]
     ],

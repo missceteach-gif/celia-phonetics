@@ -1,7 +1,7 @@
 import { build } from 'esbuild';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
-import { mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { cp, mkdir, mkdtemp, readFile, rm, stat, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
@@ -35,9 +35,11 @@ async function page(path, body) {
   await mkdir(join('dist', path), { recursive: true });
   await writeFile(join('dist', path, 'index.html'), body);
 }
-function cssAndScript(name) {
-  return '<link rel="stylesheet" href="' + prefix + '/assets/' + name +
-    '.css"><script type="module" src="' + prefix + '/assets/' + name + '.js"></script>';
+function cssAndScript(entry) {
+  const [script, { cssBundle }] = Object.entries(bundles.metafile.outputs).find(
+    ([, output]) => output.entryPoint === entry);
+  return '<link rel="stylesheet" href="' + prefix + '/' + cssBundle.slice('dist/'.length) +
+    '"><script type="module" src="' + prefix + '/' + script.slice('dist/'.length) + '"></script>';
 }
 
 const archive = Buffer.concat(await Promise.all(media.parts.map(part => readFile(new URL('media/' + part, root)))));
@@ -58,9 +60,26 @@ try {
   await rm(temporary, { recursive: true, force: true });
 }
 
-await build({
-  entryPoints: { 'a1-practice': 'src/portable/main.tsx', 'a1-worksheet': 'src/portable/worksheet.tsx' },
+await cp(new URL('media/recuts/', root), 'dist/audio/pronunciation/sound-clips', { recursive: true });
+
+const audioUrls = new Set(Object.values(lessons).flatMap(lesson => [
+  ...lesson.words.map(word => word.src),
+  ...lesson.contrasts.flat().map(word => word.src),
+  ...lesson.phrases.map(phrase => phrase.src),
+  lesson.source,
+]));
+await Promise.all([...audioUrls].filter(url => url?.startsWith(prefix + '/')).map(async url => {
+  const file = join('dist', decodeURIComponent(url.slice(prefix.length + 1)));
+  const info = await stat(file).catch(() => null);
+  if (!info?.isFile() || !info.size) throw new Error('Missing pronunciation audio: ' + url);
+}));
+
+const practiceEntry = 'src/portable/main.tsx';
+const worksheetEntry = 'src/portable/worksheet.tsx';
+const bundles = await build({
+  entryPoints: { 'a1-practice': practiceEntry, 'a1-worksheet': worksheetEntry },
   bundle: true, minify: true, jsx: 'automatic', outdir: 'dist/assets', target: 'es2022',
+  entryNames: '[name]-[hash]', metafile: true,
   external: ['/images/*'], define: { 'process.env.NODE_ENV': '"production"' },
 });
 const css = await readFile(new URL('sound-directory.css', root), 'utf8');
@@ -94,10 +113,10 @@ await page('', document('Pronunciación A1', directory, rootRedirect));
 for (const [slug, lesson] of Object.entries(lessons)) {
   await page('sounds/' + slug, document(lesson.example + ' /' + lesson.ipa + '/',
     '<main id="root" data-sound="' + escape(slug) + '"><noscript>Activa JavaScript para practicar.</noscript></main>',
-    '<link rel="canonical" href="' + prefixURL + '/sounds/' + slug + '/">' + cssAndScript('a1-practice')));
+    '<link rel="canonical" href="' + prefixURL + '/sounds/' + slug + '/">' + cssAndScript(practiceEntry)));
 }
 await page('a1/pronunciation/worksheet-a', document('Ficha original de la A',
-  '<div id="root"></div>', cssAndScript('a1-worksheet')));
+  '<div id="root"></div>', cssAndScript(worksheetEntry)));
 await page('a1/pronunciation', document('Pronunciación A1', '<p><a href="' + prefix +
   '/">Ir al índice de Pronunciación A1</a></p>', '<meta http-equiv="refresh" content="0;url=' + prefix + '/">'));
 
