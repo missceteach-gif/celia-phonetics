@@ -4,6 +4,12 @@ execFileSync('tar',['-xzf','audio-a.tar.gz']);await cp('audio-12.mp3','public/au
 for(const unit of ['1','2','3']){const dir='dist/a1/nef-activities/unit-'+unit;await mkdir(dir,{recursive:true});await cp('a1/nef-activities/unit-'+unit+'/index.html',dir+'/index.html');}
 await mkdir('dist/a1/nef-activities/unit-2/assets',{recursive:true});
 await cp('a1/nef-activities/unit-2/assets','dist/a1/nef-activities/unit-2/assets',{recursive:true});
+// Include Unit 3C Hobbies and Workbook microsites with their original image and audio assets.
+for (const name of ['hobbies','workbook-3c']) {
+  const dir='a1/nef-activities/unit-3/'+name;
+  await mkdir('dist/'+dir,{recursive:true});
+  await cp(dir,'dist/'+dir,{recursive:true});
+}
 // Include the 3B workbook microsite and its original MP3 in GitHub Pages output.
 await mkdir('dist/a1/nef-activities/unit-3/workbook-3b',{recursive:true});
 await cp('a1/nef-activities/unit-3/workbook-3b/index.html','dist/a1/nef-activities/unit-3/workbook-3b/index.html');
