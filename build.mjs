@@ -6,6 +6,7 @@ await mkdir('dist/a1/nef-activities/unit-2/assets',{recursive:true});
 await cp('a1/nef-activities/unit-2/assets','dist/a1/nef-activities/unit-2/assets',{recursive:true});
 // Publish the extra Unit 2C grammar games and preserve their relative return link.
 await cp('a1/nef-activities/unit-2/there-is-there-are','dist/a1/nef-activities/unit-2/there-is-there-are',{recursive:true});
+await cp('a1/nef-activities/unit-2/object-pronouns','dist/a1/nef-activities/unit-2/object-pronouns',{recursive:true});
 // Include Unit 3C Hobbies and Workbook microsites with their original image and audio assets.
 for (const name of ['hobbies','workbook-3c']) {
   const dir='a1/nef-activities/unit-3/'+name;
